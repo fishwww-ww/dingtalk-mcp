@@ -153,4 +153,4 @@ If the extension does not respond or returns errors, check the following first:
 
 ---
 
-*Based on the [Gemini CLI Extensions Guide](https://geminicli.com/docs/extensions/getting-started-extensions/) and [open-dingtalk/dingtalk-mcp](https://github.com/open-dingtalk/dingtalk-mcp).*
+_Based on the [Gemini CLI Extensions Guide](https://geminicli.com/docs/extensions/) and [open-dingtalk/dingtalk-mcp](https://github.com/open-dingtalk/dingtalk-mcp)._

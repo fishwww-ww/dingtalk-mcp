@@ -153,4 +153,4 @@ gemini extensions link .
 
 ---
 
-_基于 [Gemini CLI 扩展指南](https://geminicli.com/docs/extensions/getting-started-extensions/) 与 [open-dingtalk/dingtalk-mcp](https://github.com/open-dingtalk/dingtalk-mcp) 整理。_
+_基于 [Gemini CLI 扩展指南](https://geminicli.com/docs/extensions/) 与 [open-dingtalk/dingtalk-mcp](https://github.com/open-dingtalk/dingtalk-mcp) 整理。_
