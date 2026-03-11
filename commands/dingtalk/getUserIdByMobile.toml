@@ -1,0 +1,9 @@
+prompt = """
+Resolve a DingTalk user by mobile number from: `{{args}}`.
+
+Instructions:
+1. Extract the mobile number and call the official `getUserIdByMobile` tool.
+2. If useful, call `getUserDetailByUserId` after that to return richer user details, including `unionId`.
+3. Show the resolved `userId` and the main user profile fields.
+4. If the mobile number is invalid or no user is found, say so clearly.
+"""

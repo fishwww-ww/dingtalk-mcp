@@ -1,0 +1,9 @@
+prompt = """
+Get a DingTalk event detail from: `{{args}}`.
+
+Instructions:
+1. If the request contains `eventId`, resolve the owner if needed and call the official `getEvent` tool directly.
+2. If the request does not contain `eventId`, use `currentDateTime` and `getCalendarView` first to locate the likely event.
+3. If multiple candidate events match, ask the user to confirm the target event before proceeding.
+4. Return the important details, including title, time, location, organizer, attendees, online meeting info, and event id.
+"""

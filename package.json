@@ -1,0 +1,6 @@
+{
+  "name": "dingtalk-mcp",
+  "version": "1.0.0",
+  "description": "A Gemini CLI extension for DingTalk's MCP server.",
+  "license": "GPLv3"
+}

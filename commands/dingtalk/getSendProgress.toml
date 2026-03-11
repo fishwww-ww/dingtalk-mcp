@@ -1,0 +1,9 @@
+prompt = """
+Get a DingTalk work notice send progress from: `{{args}}`.
+
+Instructions:
+1. Extract the notice `task_id` from the request.
+2. Use the official `getSendProgress` tool.
+3. Summarize the current progress clearly and include the task id.
+4. If `task_id` is missing, ask for it explicitly.
+"""

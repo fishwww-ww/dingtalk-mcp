@@ -1,0 +1,9 @@
+prompt = """
+Get attendees for a DingTalk event from: `{{args}}`.
+
+Instructions:
+1. Resolve the organizer with `searchUser` and `getUserDetailByUserId` if needed.
+2. If `eventId` is missing, use `getCalendarView` to locate the likely event and ask for clarification if needed.
+3. Call the official `getAttendees` tool.
+4. Return the attendee list clearly, including attendee id, response status, and optional flag if available.
+"""

@@ -1,0 +1,10 @@
+prompt = """
+Get a DingTalk calendar view from: `{{args}}`.
+
+Instructions:
+1. Use `currentDateTime` if the request contains relative dates or times.
+2. If a person is mentioned, resolve that person with `searchUser` and `getUserDetailByUserId` to obtain the required `unionId`.
+3. Use the official `getCalendarView` tool with `calendarId` set to `primary` unless the user specifies another calendar.
+4. Present the events in time order with title, start time, end time, organizer, and event id.
+5. If no events match, say so clearly.
+"""

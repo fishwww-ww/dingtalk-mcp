@@ -1,0 +1,11 @@
+prompt = """
+Update a DingTalk calendar event from: `{{args}}`.
+
+Instructions:
+1. Use `currentDateTime` when relative dates or times must be resolved.
+2. Resolve the calendar owner with `searchUser` and `getUserDetailByUserId` if needed.
+3. If the request does not include an `eventId`, use `getCalendarView` to find likely matching events first.
+4. If multiple events could match, ask the user to confirm the target event before changing anything.
+5. Use `updateEvent` with `calendarId` set to `primary` unless the user specifies another calendar.
+6. Confirm exactly what changed and include the event id.
+"""

@@ -1,0 +1,11 @@
+prompt = """
+Create a DingTalk calendar event from: `{{args}}`.
+
+Instructions:
+1. Use `currentDateTime` if the request contains relative dates or times.
+2. Resolve the organizer with `searchUser` and `getUserDetailByUserId` if a person name is given.
+3. Resolve attendee names the same way when attendees are mentioned.
+4. Use `createEvent` with `calendarId` set to `primary` unless the user specifies another calendar.
+5. If required information is missing or ambiguous, ask a concise follow-up instead of guessing.
+6. Confirm the created event with its title, time, organizer, attendees, and event id.
+"""

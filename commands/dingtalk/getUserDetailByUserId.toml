@@ -1,0 +1,9 @@
+prompt = """
+Get DingTalk user details from: `{{args}}`.
+
+Instructions:
+1. Extract the `userId` from the request. If the user gave a name instead of a `userId`, use `searchUser` first and ask for clarification if multiple candidates match.
+2. Call the official `getUserDetailByUserId` tool.
+3. Return the key fields needed for follow-up actions, including `userId`, `unionId`, display name, departments, title, and mobile if present.
+4. If the user cannot be resolved confidently, ask a concise follow-up instead of guessing.
+"""

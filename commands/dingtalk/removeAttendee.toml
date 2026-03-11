@@ -1,0 +1,10 @@
+prompt = """
+Remove attendees from a DingTalk event from: `{{args}}`.
+
+Instructions:
+1. Resolve the organizer with `searchUser` and `getUserDetailByUserId` if needed.
+2. Resolve the attendee names to DingTalk `unionId` values.
+3. If `eventId` is missing, use `getCalendarView` first and ask for confirmation if the target event is ambiguous.
+4. Use the official `removeAttendee` tool.
+5. Confirm which attendees were removed and include the target `eventId`.
+"""

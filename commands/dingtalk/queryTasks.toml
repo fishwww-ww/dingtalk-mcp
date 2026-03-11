@@ -1,0 +1,10 @@
+prompt = """
+Query DingTalk tasks from: `{{args}}`.
+
+Instructions:
+1. Use `currentDateTime` if the request contains relative due dates or time windows.
+2. Resolve the target user with `searchUser` and `getUserDetailByUserId` if the request gives a name rather than a `unionId`.
+3. Use the official `queryTasks` tool.
+4. Return tasks in a compact list with task id, subject, done status, due time, creator, and executors if available.
+5. If there are no matches, say so clearly.
+"""

@@ -1,0 +1,10 @@
+prompt = """
+Add attendees to a DingTalk event from: `{{args}}`.
+
+Instructions:
+1. Resolve the organizer with `searchUser` and `getUserDetailByUserId` if needed to obtain the required `unionId`.
+2. Resolve each attendee name the same way and build `attendeesToAdd` with DingTalk `unionId` values.
+3. If `eventId` is missing, use `getCalendarView` to locate the event and ask for confirmation if multiple candidates match.
+4. Use the official `addAttendee` tool.
+5. Confirm the final attendee additions and include the target `eventId`.
+"""

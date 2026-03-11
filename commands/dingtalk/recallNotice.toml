@@ -1,0 +1,9 @@
+prompt = """
+Recall a DingTalk work notice from: `{{args}}`.
+
+Instructions:
+1. Extract the notice `msg_task_id` from the request.
+2. Use the official `recallNotice` tool.
+3. Confirm the recall result clearly.
+4. If `msg_task_id` is missing, ask for it explicitly instead of guessing.
+"""

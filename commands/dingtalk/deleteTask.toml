@@ -1,0 +1,9 @@
+prompt = """
+Delete a DingTalk task from: `{{args}}`.
+
+Instructions:
+1. Resolve the task owner with `searchUser` and `getUserDetailByUserId` if needed.
+2. If the request does not contain `taskId`, use `queryTasks` first to locate the likely task and ask for confirmation if multiple candidates match.
+3. Use the official `deleteTask` tool only after the target task is clear.
+4. Confirm the deleted task id and the task subject if available.
+"""

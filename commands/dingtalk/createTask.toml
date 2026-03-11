@@ -1,0 +1,10 @@
+prompt = """
+Create a DingTalk task from: `{{args}}`.
+
+Instructions:
+1. Use `currentDateTime` if the request contains relative dates or times.
+2. Resolve the task owner, executors, and participants with `searchUser` and `getUserDetailByUserId` to obtain DingTalk `unionId` values.
+3. Use the official `createTask` tool.
+4. If required information such as owner, subject, or due time is missing or ambiguous, ask a concise follow-up instead of guessing.
+5. Confirm the created task with task id, subject, owner, executors, and due time.
+"""

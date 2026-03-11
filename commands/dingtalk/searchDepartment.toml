@@ -1,0 +1,9 @@
+prompt = """
+Search DingTalk departments from: `{{args}}`.
+
+Instructions:
+1. Use the official `searchDepartment` tool first.
+2. Return the matched departments with department id, department name, and any path or parent hints available in the response.
+3. If there are multiple strong matches, present them clearly instead of guessing.
+4. If there are no matches, say so clearly.
+"""

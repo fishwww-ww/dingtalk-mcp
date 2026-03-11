@@ -1,0 +1,9 @@
+prompt = """
+Get a DingTalk work notice send result from: `{{args}}`.
+
+Instructions:
+1. Extract the notice `task_id` from the request.
+2. Use the official `getSendResult` tool.
+3. Summarize the send result clearly, including success count, failure count, and recipient details if available.
+4. If `task_id` is missing, ask for it explicitly.
+"""

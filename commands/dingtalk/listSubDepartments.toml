@@ -1,0 +1,9 @@
+prompt = """
+List DingTalk sub-departments from: `{{args}}`.
+
+Instructions:
+1. If the request includes a department id, use it. If it only includes a department name, call `searchDepartment` first.
+2. Use the official `listSubDepartments` tool.
+3. Return the direct child departments in a compact list with department id and name.
+4. If the parent department is ambiguous, ask a concise follow-up before proceeding.
+"""

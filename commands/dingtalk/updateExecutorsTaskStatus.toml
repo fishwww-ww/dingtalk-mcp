@@ -1,0 +1,9 @@
+prompt = """
+Update executor status for a DingTalk task from: `{{args}}`.
+
+Instructions:
+1. Resolve the task owner and executor names with `searchUser` and `getUserDetailByUserId` to obtain `unionId` values.
+2. If `taskId` is missing, use `queryTasks` first to locate the likely task and ask for confirmation if the target is ambiguous.
+3. Build `executorStatusList` exactly as required by the official `updateExecutorsTaskStatus` tool.
+4. Confirm which executors were updated and their final done status.
+"""

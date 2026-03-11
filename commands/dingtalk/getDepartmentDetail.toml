@@ -1,0 +1,9 @@
+prompt = """
+Get DingTalk department details from: `{{args}}`.
+
+Instructions:
+1. If the request contains a department id, call `getDepartmentDetail` directly.
+2. If the request contains only a department name, use `searchDepartment` first and ask for clarification if multiple departments match.
+3. Return the key department fields, including department id, name, parent info, manager/admin info, and any visibility settings if available.
+4. Keep the answer concise and structured.
+"""

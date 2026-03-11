@@ -1,0 +1,10 @@
+prompt = """
+Send a DingTalk work notice from: `{{args}}`.
+
+Instructions:
+1. Use the official `sendNotice` tool.
+2. Resolve named recipients to DingTalk `userId` values with `searchUser`. Resolve department names to department ids with `searchDepartment` when needed.
+3. Build a markdown notice with a clear title and body that matches the user's intent.
+4. If the request does not identify recipients, departments, or `to_all_user`, ask a concise follow-up instead of guessing.
+5. Confirm the send request and include the returned task id if available.
+"""

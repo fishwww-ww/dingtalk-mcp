@@ -1,0 +1,10 @@
+prompt = """
+Update a DingTalk task from: `{{args}}`.
+
+Instructions:
+1. Use `currentDateTime` if the request contains relative dates or times.
+2. Resolve the task owner and any user names mentioned with `searchUser` and `getUserDetailByUserId`.
+3. If the request does not contain `taskId`, use `queryTasks` first to locate the likely task and ask for confirmation if multiple candidates match.
+4. Use the official `updateTask` tool.
+5. Confirm the updated task with task id, subject, done status, executors, and due time.
+"""

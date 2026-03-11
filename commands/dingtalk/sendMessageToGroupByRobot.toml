@@ -1,0 +1,10 @@
+prompt = """
+Send a DingTalk group message by robot from: `{{args}}`.
+
+Instructions:
+1. Use the official `sendMessageToGroupByRobot` tool.
+2. Extract or request the target `openConversationId`. Do not guess it.
+3. Build a markdown message using the official `msgKey` and `msgParam` format.
+4. Use this command for normal robot group messages, not DING messages and not custom robot access-token flows.
+5. Confirm the target conversation and returned message identifiers if available.
+"""

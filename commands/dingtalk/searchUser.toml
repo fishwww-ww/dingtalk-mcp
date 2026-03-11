@@ -1,0 +1,9 @@
+prompt = """
+Search DingTalk users from: `{{args}}`.
+
+Instructions:
+1. Use the official `searchUser` tool first.
+2. If the request asks for more detail or the result will be used by another command, call `getUserDetailByUserId` for the best matches.
+3. Show the best matches with `userId`, `unionId`, display name, mobile, and department info if available.
+4. If there are no matches, say so clearly.
+"""

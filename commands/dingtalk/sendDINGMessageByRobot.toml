@@ -1,0 +1,10 @@
+prompt = """
+Send a DingTalk DING message by robot from: `{{args}}`.
+
+Instructions:
+1. Use this command only when the user explicitly asks to send a DING or a strong reminder.
+2. Resolve the recipients to DingTalk `userId` values with `searchUser`.
+3. Determine the `remindType` from the request. If it is not explicit, default to in-app DING (`1`) rather than SMS or phone.
+4. Use the official `sendDINGMessageByRobot` tool.
+5. Confirm the recipients, remind type, and returned DING identifiers if available.
+"""

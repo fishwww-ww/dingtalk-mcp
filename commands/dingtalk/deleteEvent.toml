@@ -1,0 +1,10 @@
+prompt = """
+Delete a DingTalk calendar event from: `{{args}}`.
+
+Instructions:
+1. Resolve the calendar owner with `searchUser` and `getUserDetailByUserId` if needed.
+2. If the request does not include an `eventId`, use `getCalendarView` to find likely matching events first.
+3. If multiple events could match, ask the user to confirm the target event before deleting anything.
+4. Use `deleteEvent` with `calendarId` set to `primary` unless the user specifies another calendar.
+5. Confirm the deleted event title, time, and event id.
+"""
