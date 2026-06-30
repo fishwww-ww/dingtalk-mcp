@@ -35,22 +35,34 @@ Before using the extension, you **must** configure your credentials in `gemini-e
 This is required for the MCP server to connect to the DingTalk API.
 
 - Open `gemini-extension.json`.
-- Locate the `env` object under `mcpServers`.
-- Replace the placeholders with your actual credentials.
+- Locate the `settings` array and confirm the required DingTalk credential variables.
+- Gemini CLI stores these values during extension configuration and passes them to the MCP server.
 
 ```json
 {
   "name": "dingtalk-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A Gemini CLI extension for DingTalk's MCP server.",
   "contextFileName": "GEMINI.md",
+  "settings": [
+    {
+      "name": "DingTalk Client ID",
+      "description": "Client ID for your DingTalk internal enterprise app.",
+      "envVar": "DINGTALK_Client_ID",
+      "sensitive": false
+    },
+    {
+      "name": "DingTalk Client Secret",
+      "description": "Client Secret for your DingTalk internal enterprise app.",
+      "envVar": "DINGTALK_Client_Secret",
+      "sensitive": true
+    }
+  ],
   "mcpServers": {
     "dingtalk-mcp": {
       "command": "npx",
       "args": ["-y", "dingtalk-mcp@latest"],
       "env": {
-        "DINGTALK_Client_ID": "<your_dingtalk_client_id>",
-        "DINGTALK_Client_Secret": "<your_dingtalk_client_secret>",
         "ACTIVE_PROFILES": "dingtalk-contacts,dingtalk-calendar"
       }
     }
@@ -63,6 +75,12 @@ This is required for the MCP server to connect to the DingTalk API.
 - `DINGTALK_Client_ID`: DingTalk app Client ID
 - `DINGTALK_Client_Secret`: DingTalk app Client Secret
 - `ACTIVE_PROFILES`: Official DingTalk MCP profiles to enable
+
+You can update saved credentials later with:
+
+```bash
+gemini extensions config dingtalk-mcp
+```
 
 If you only need basic scenarios, it is recommended to enable at least:
 
@@ -91,6 +109,12 @@ After updating the configuration file, run the following command to link the ext
 
 ```bash
 gemini extensions link .
+```
+
+Or install the extension from GitHub:
+
+```bash
+gemini extensions install https://github.com/fishwww-ww/dingtalk-mcp
 ```
 
 After running the command, restart your Gemini CLI session.

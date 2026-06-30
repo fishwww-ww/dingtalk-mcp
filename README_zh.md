@@ -35,22 +35,34 @@
 这是 MCP 服务器连接钉钉 API 的必要条件。
 
 - 打开 `gemini-extension.json`。
-- 找到 `mcpServers` 下的 `env` 对象。
-- 将其中的占位符替换为您自己的凭证。
+- 找到 `settings` 数组，并确认需要配置的钉钉凭证变量。
+- Gemini CLI 会在扩展配置阶段保存这些值，并传递给 MCP 服务器。
 
 ```json
 {
   "name": "dingtalk-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A Gemini CLI extension for DingTalk's MCP server.",
   "contextFileName": "GEMINI.md",
+  "settings": [
+    {
+      "name": "DingTalk Client ID",
+      "description": "Client ID for your DingTalk internal enterprise app.",
+      "envVar": "DINGTALK_Client_ID",
+      "sensitive": false
+    },
+    {
+      "name": "DingTalk Client Secret",
+      "description": "Client Secret for your DingTalk internal enterprise app.",
+      "envVar": "DINGTALK_Client_Secret",
+      "sensitive": true
+    }
+  ],
   "mcpServers": {
     "dingtalk-mcp": {
       "command": "npx",
       "args": ["-y", "dingtalk-mcp@latest"],
       "env": {
-        "DINGTALK_Client_ID": "<your_dingtalk_client_id>",
-        "DINGTALK_Client_Secret": "<your_dingtalk_client_secret>",
         "ACTIVE_PROFILES": "dingtalk-contacts,dingtalk-calendar"
       }
     }
@@ -63,6 +75,12 @@
 - `DINGTALK_Client_ID`：钉钉应用 Client ID
 - `DINGTALK_Client_Secret`：钉钉应用 Client Secret
 - `ACTIVE_PROFILES`：启用的官方 DingTalk MCP profile
+
+如果后续需要更新已保存的凭证，可以运行：
+
+```bash
+gemini extensions config dingtalk-mcp
+```
 
 如果您只需要使用基础场景，建议至少启用：
 
@@ -91,6 +109,12 @@ all
 
 ```bash
 gemini extensions link .
+```
+
+也可以直接从 GitHub 安装扩展：
+
+```bash
+gemini extensions install https://github.com/fishwww-ww/dingtalk-mcp
 ```
 
 运行完成后，请重启 Gemini CLI 会话。

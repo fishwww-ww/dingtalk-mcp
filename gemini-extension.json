@@ -1,8 +1,22 @@
 {
   "name": "dingtalk-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A Gemini CLI extension for DingTalk's MCP server.",
   "contextFileName": "GEMINI.md",
+  "settings": [
+    {
+      "name": "DingTalk Client ID",
+      "description": "Client ID for your DingTalk internal enterprise app.",
+      "envVar": "DINGTALK_Client_ID",
+      "sensitive": false
+    },
+    {
+      "name": "DingTalk Client Secret",
+      "description": "Client Secret for your DingTalk internal enterprise app.",
+      "envVar": "DINGTALK_Client_Secret",
+      "sensitive": true
+    }
+  ],
   "mcpServers": {
     "dingtalk-mcp": {
       "command": "npx",
@@ -11,8 +25,6 @@
         "dingtalk-mcp@latest"
       ],
       "env": {
-        "DINGTALK_Client_ID": "<your_dingtalk_client_id>",
-        "DINGTALK_Client_Secret": "<your_dingtalk_client_secret>",
         "ACTIVE_PROFILES": "dingtalk-contacts,dingtalk-calendar"
       }
     }
